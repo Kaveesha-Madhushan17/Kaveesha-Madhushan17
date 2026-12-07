@@ -86,12 +86,12 @@ class Kaveesha:
 
 <p align="center">
   <code>// web · backend · data</code><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,spring,fastapi,mongodb&perline=12" alt="Web and backend" />
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,spring,mongodb&perline=12" alt="Web and backend" />
 </p>
 
 <p align="center">
   <code>// cloud · devops</code><br/><br/>
-  <img src="https://skillicons.dev/icons?i=aws,azure,docker,nginx,githubactions,linux,git&perline=12" alt="Cloud and DevOps" />
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,linux,git&perline=12" alt="Cloud and DevOps" />
 </p>
 
 <p align="center">
